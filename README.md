@@ -2,6 +2,14 @@
 
 A Chainlit chatbot using Gemini through the OpenAI-compatible API. Each request sends only the current message.
 
+[![CI](https://github.com/Sohail-AI-Architect/simple_chatbot/actions/workflows/ci.yml/badge.svg)](https://github.com/Sohail-AI-Architect/simple_chatbot/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/Python-155e75) ![Chainlit](https://img.shields.io/badge/Chainlit-155e75)
+
+## What to try
+
+Each prompt stands alone. Compare two independent prompts or run the local configuration checks without contacting the model.
+
+[Inspect CI runs](https://github.com/Sohail-AI-Architect/simple_chatbot/actions)
+
 ## Local configuration
 
 Set `GEMINI_API_KEY` in the server environment. For development, copy
